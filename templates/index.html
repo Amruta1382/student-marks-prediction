@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Marks Prediction</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+<center>
+    <div class="container">
+    <h1>Student Marks Prediction</h1>
+
+    <form action="/predict" method="post">
+        <input  type="number" name="hours"
+    placeholder="Enter study hours"
+    min="0"
+    step="0.1"
+    required
+>
+        <br><br>
+        <button type="submit">Predict</button>
+    </form>
+<div class="result">
+    <h2>{{ prediction_text }}</h2>
+    </div>
+</div>
+</center>
+</body>
+</html>
